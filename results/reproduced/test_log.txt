@@ -1,0 +1,11 @@
+test_actor_bounds_and_update (test_ems.TestEMS.test_actor_bounds_and_update) ... ok
+test_data (test_ems.TestEMS.test_data) ... ok
+test_energy_balance (test_ems.TestEMS.test_energy_balance) ... ok
+test_grid_limit_and_unmet (test_ems.TestEMS.test_grid_limit_and_unmet) ... ok
+test_no_future_features (test_ems.TestEMS.test_no_future_features) ... ok
+test_soc_transition (test_ems.TestEMS.test_soc_transition) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.124s
+
+OK

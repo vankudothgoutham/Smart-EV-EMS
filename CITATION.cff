@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this research prototype, cite the academic team and the original literature."
+title: "Smart EV-EMS: Forecast-Assisted Energy Management for Solar-Powered EV Charging Stations"
+type: software
+authors:
+  - family-names: Goutham
+    given-names: V.
+  - family-names: Akshath Adithya
+    given-names: J.
+  - family-names: Sriram
+    given-names: G.
+version: "0.1.0"
+abstract: "Reconstructed research prototype using a supplied 2019 India hourly dataset, tree-based forecasting and a NumPy continuous-action PPO battery controller. Historical and independently reproduced experiments are distinguished."
+keywords:
+  - electric vehicle charging
+  - energy management
+  - reinforcement learning
+  - battery storage
+  - solar forecasting

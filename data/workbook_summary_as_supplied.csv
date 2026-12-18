@@ -1,0 +1,5 @@
+Dataset,Date Range,Total Hours,Features,Avg Solar Output (kW),Avg EV Demand (kW),Total EV Demand (kWh),DERC Grid Tariff Tiers (Rs/kWh),Max Temperature (C),Data Source
+Raw (Full Year 2019),"Jan 1 - Dec 31, 2019",8760,13,18.45,51.84,454081,5.50 / 6.50 / 8.00 / 9.50 / 11.20,48.14,NASA POWER New Delhi + DERC ToD + Indian EV Fleet (2W/3W/4W)
+Train Split (70%),"Jan 1 - Sep 12, 2019",6098,49,0.22,0.35,2119,,,
+Validation Split (15%),"Sep 13 - Nov 6, 2019",1306,49,0.17,0.34,450,,,
+Test Split (15%),"Nov 7 - Dec 31, 2019",1308,49,0.11,0.34,451,,,

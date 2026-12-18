@@ -1,0 +1,20 @@
+{
+  "source_workbook": "India_Dataset_Overview.xlsx",
+  "source_sha256": "fbc4f4ac7872f0d575f63b0c09df65aec959dda4303072c25ba1b0124fc57314",
+  "raw_csv_sha256": "8316bddd4eedec22756c2d139967a201447951d96238c469f6d56459f618f4d9",
+  "rows": 8760,
+  "columns": 13,
+  "missing_cells": 0,
+  "duplicate_timestamps": 0,
+  "start": "2019-01-01 00:00:00",
+  "end": "2019-12-31 23:00:00",
+  "hourly_spacing": true,
+  "tariff_levels_inr_per_kwh": [
+    5.5,
+    6.5,
+    8.0,
+    9.5,
+    11.2
+  ],
+  "test_demand_kwh": 67385.28
+}

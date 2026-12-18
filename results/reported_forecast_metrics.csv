@@ -1,0 +1,3 @@
+target,model,r2,mae_kw,rmse_kw,source
+solar_output_kw,XGBoost,0.9996,0.088,0.384,presentation slide 12
+ev_demand_kw,Random Forest,0.9587,1.83,2.94,presentation slide 12

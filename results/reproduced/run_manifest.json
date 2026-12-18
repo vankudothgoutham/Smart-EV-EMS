@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "episodes": 150,
+  "train_hours": 6098,
+  "validation_hours": 1306,
+  "test_hours": 1308,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "solar_model": "HistGradientBoosting (fallback)",
+  "model_type": "NumPy PPO",
+  "data": "India_Dataset_Overview.xlsx raw worksheet (CSV export)",
+  "test_start": "2019-11-07 12:00:00"
+}

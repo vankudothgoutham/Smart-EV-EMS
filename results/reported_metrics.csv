@@ -1,0 +1,16 @@
+region,metric,unit,rule_based,ppo,source
+India,total_cost_including_degradation,INR,446602.66,249578.15,report p7
+India,grid_electricity_cost,INR,445780.49,249478.22,report p7
+India,grid_dependency,percent,79.39,48.69,report p7
+India,grid_energy,kWh,53496.6,32799.4,report p7
+India,ev_demand_satisfaction,percent,100,59.84,report p7
+India,renewable_utilization,percent,20.63,11.16,report p7
+India,battery_wear_cycles,cycles,1.03,0.12,presentation slide 14 (report rounds differently)
+India,solar_used,kWh,13656.2,7472.5,presentation slide 14
+US,total_cost_including_degradation,USD,4225.81,2856.82,report p4
+US,grid_electricity_cost,USD,4031.75,2797.95,report p4
+US,grid_dependency,percent,62.39,41.96,report p4
+US,grid_energy,kWh,26973.9,18142.2,report p4
+US,battery_wear_cycles,cycles,19.4,5.9,report p4
+US,renewable_utilization,percent,37.42,19.73,report p4
+US,ev_demand_satisfaction,percent,99.45,61.58,report p4
